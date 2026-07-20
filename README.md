@@ -13,7 +13,10 @@ Este programa fue desarrollado en C++ utilizando estructuras de bucles iterativo
 A continuación se muestran los escenarios de ejecución obligatorios:
 
 ### Escenario 1: Estudiante Aprobado (Caso: Penencio Rodríguez)
-![Escenario Aprobado](foto1.png)
+![Escenario Aprobado](
 
 ### Escenario 2: Estudiante Reprobado (Caso: Bulbania Rivera)
-![Escenario Reprobado](foto2.png)
+![Escenario Reprobado](
+
+<img width="1920" height="1200" alt="foto ecenario 1 y 2" src="https://github.com/user-attachments/assets/ebb76099-ff4e-405a-bb97-3d85a1086cbc" />
+
